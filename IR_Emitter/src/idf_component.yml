@@ -1,0 +1,2 @@
+dependencies:
+  espressif/ir_protocols: "^0.1.0"s
